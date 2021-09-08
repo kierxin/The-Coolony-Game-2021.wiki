@@ -1,5 +1,5 @@
 # Welcome to the The-Coolony-Game wiki!
-### After I finished a week of work on this project, I wrote about it:
+### After I finished approximately a week of work on this project, I wrote about it:
 
 Built with vanilla JS, HTML, and SCSS, this is an ant-themed, idle-clicker-esque game that I built for the week-long JavaScript Project for App Academy. It's a front-end app where the user delegates tasks to the ants in the colony, gathering resources and discovering more tunnels, while ensuring that their ants don't starve.
 
